@@ -1,0 +1,60 @@
+name: examen_tiktok
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.10.1 <4.0.0"  # Corrigé
+
+dependencies:
+  flutter:
+    sdk: flutter
+  video_player: ^2.8.3
+  camera: ^0.10.5
+  share_plus: ^7.2.2
+  image_picker: ^0.8.8  # Ajouté pour ImagePicker
+  cached_network_image: ^3.3.0
+  # shimmer: ^3.0.0  # Optionnel, vous pouvez le retirer
+  # page_transition: ^2.0.9  # Optionnel
+  # flutter_animate: ^4.1.1  # Optionnel
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/videos/
+    - assets/images/
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icones/tiktokicon.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: "assets/icones/image.png"
+  android: true
+  ios: true
+  # SUPPRIMEZ CES LIGNES - elles ne sont pas valides dans pubspec.yaml
+  # permissions:
+  #   - camera
+  #   - microphone
+  #   - photos
+  # 
+  # android:
+  #   permissions:
+  #     - CAMERA
+  #     - RECORD_AUDIO
+  #     - WRITE_EXTERNAL_STORAGE
+  #     - READ_EXTERNAL_STORAGE
